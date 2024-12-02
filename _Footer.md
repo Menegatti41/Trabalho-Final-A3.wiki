@@ -1,0 +1,1 @@
+![Diagrama de caso de uso - Diagrama de caso de uso (3)](https://github.com/user-attachments/assets/86bd2c52-0717-4e63-837e-5be3312b07f6)
